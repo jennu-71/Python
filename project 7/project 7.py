@@ -1,1 +1,0 @@
-'''My name is Jenny.I am learning Python.'''
